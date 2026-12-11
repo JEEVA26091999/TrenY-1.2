@@ -1,0 +1,6 @@
+{
+  "name": "TwinY - Social Media & Microblogging",
+  "description": "A modern, Twitter/X-inspired social media and microblogging platform with real-time posts, messaging, notifications, explore, and profiles.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
